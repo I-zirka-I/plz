@@ -5,7 +5,7 @@
 
 int main(int argc, char** argv){
     char* str = (char*)malloc(sizeof(char) * SIZE);
-    printf("Введите свое имя:\n");
+    printf("Введите свое имя: \n");
     scanf("%s", str);
     printf("Привет, %s", str);
     return 0;
